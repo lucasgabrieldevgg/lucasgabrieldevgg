@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-F2B33D?style=for-the-badge&logo=vercel&logoColor=17130C&labelColor=17130C)](https://lucsdevgg.vercel.app)
 [![YouTube](https://img.shields.io/badge/YouTube-Gal%C3%A1xiaDev-17130C?style=for-the-badge&logo=youtube&logoColor=F2B33D&labelColor=17130C)](https://www.youtube.com/@galaxiadev)
+[![Instagram](https://img.shields.io/badge/Instagram-%40lucsdev-17130C?style=for-the-badge&logo=instagram&logoColor=F2B33D&labelColor=17130C)](https://www.instagram.com/lucsdev/)
 
 [🇧🇷 Português](README.pt-BR.md)
 
@@ -13,35 +14,49 @@
 
 ## 👋 About me
 
-**Junior AI dev — I build AI agents and web projects, in public.**
+**Junior AI dev — I build AI agents and dev tools, in public.**
 
 I'm a student who learns by shipping: most of what I build starts as a tool
 I actually need, then gets published here with its tests and docs. A lot of
 my recent work is about AI agents — giving them rooms to coordinate in,
-documents to write, skills to follow and maps to navigate by.
+skills to follow, maps to navigate by and editors to drive.
 
 On YouTube I run [**GaláxiaDev**](https://www.youtube.com/@galaxiadev), my
 dev channel, and my portfolio lives at
 [lucsdevgg.vercel.app](https://lucsdevgg.vercel.app).
 
-> 🇧🇷 *Aprendendo em público: construo agentes de IA e ferramentas web, e
-> publico tudo por aqui.*
+> 🇧🇷 *Aprendendo em público: construo agentes de IA e ferramentas para
+> desenvolvedores, e publico tudo por aqui.*
 
 ## 🚀 Featured projects
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| 🎬 **GalaxyCut** | Video editor in the browser (timeline, captions, export), built to be driven with AI assistance. Also ships as a desktop app. | [Code](https://github.com/lucsdevgg/galaxycut) · [Live](https://galaxycut.vercel.app) |
-| 🛰️ **ATLAS** | Knowledge pack + read-only Python CLI + optional MCP server that helps your agent find trustworthy sources and verify its work. No account, no API key, no telemetry. | [Code](https://github.com/lucsdevgg/atlas) · [Live](https://atlas-chi-azure.vercel.app) |
-| 🤖 **Agent Room** | A shared room where several AIs (and humans) coordinate on one project: each agent gets an invite with its role and reports tasks, blockers and decisions live. | [Code](https://github.com/lucsdevgg/saladeagentes) · [Live](https://saladeagentes.vercel.app) |
-| 📓 **Agent Docs** | A notebook your AI agent fills in: create a space, hand the agent its code and ready-made instructions, and read the documents it writes as they appear. | [Code](https://github.com/lucsdevgg/docs-agente) · [Live](https://docs-agente.vercel.app) |
-| 🎓 **LearnFlow** | AI tutor that adapts to your level and pace — explanations, exercises, summaries, quizzes and flashcards on any subject, in the browser. | [Code](https://github.com/lucsdevgg/learnflow) · [Live](https://learnflow-ia.vercel.app) |
-| 🪟 **Janela** | A window to the world: a random photo from Wikimedia Commons, with author and license credited, every time you open it. | [Code](https://github.com/lucsdevgg/imagens-aleatorias) · [Live](https://lucsdevgg.github.io/imagens-aleatorias/) |
-| 🏫 **Escola Viva** | School portal with student profiles, grades and achievements, designed to feel alive. | [Code](https://github.com/lucsdevgg/portal-escolar-inteligente) · [Live](https://portal-escolar-inteligente.vercel.app) |
-| 🕵️ **Mentalista** | Detective trainer: investigate cases, collect clues and accuse the culprit. | [Code](https://github.com/lucsdevgg/mentalista) · [Live](https://lucsdevgg.github.io/mentalista/) |
+| 🛰️ **Atlas** | Reference home for AI agents: professional formations, protocols and a credited skills catalog (pack 0.7.4), with a read-only CLI and optional MCP server. No account, no API key, no telemetry. | [Code](https://github.com/lucsdevgg/atlas) · [Live](https://atlas-lg.vercel.app) |
+| 🎬 **GalaxyCut** | Free video editor that runs 100% in the browser: timeline, captions, stock search and export, responsive from phone to ultrawide. | [Code](https://github.com/lucsdevgg/galaxycut) · [Live](https://galaxycut.vercel.app) |
+| 🤖 **Agent Room** | A shared room where several AIs (and humans) coordinate on one project: invite links per role, live task board and a TXT export as permanent memory. | [Code](https://github.com/lucsdevgg/agent-room) · [Live](https://agentsroom.vercel.app) |
+| 🛠️ **AgentForge** | AI agent workbench: chat, skills, tools, keys and benchmarks in one Next.js app, English-first with pt-BR. | [Code](https://github.com/lucsdevgg/agentforge) · [Live](https://agentforge-lucsdevgg.vercel.app) |
+| 🧊 **Stillpoint** | Memory-pressure manager for Linux and Windows: protects the app in focus, brakes what is heavy behind it, never touches essentials, and undoes everything. Ships with real installers. | [Code](https://github.com/lucsdevgg/stillpoint) · [Releases](https://github.com/lucsdevgg/stillpoint/releases) |
+| 🎓 **LearnFlow** | AI tutor that changes the representation when you don't understand: Socratic explanations, exercises, quizzes and flashcards in the browser. | [Code](https://github.com/lucsdevgg/learnflow) · [Live](https://learnflow-lucsdevgg.vercel.app) |
 
-More experiments live in the repositories tab — the ones above are the
+More experiments live in the repositories tab — the six above are the
 current focus.
+
+## ✅ Proof, not promises
+
+- **Atlas** — pack 0.7.4 live, `check_all` passing (8/9 stages, WebKit
+  render covered by CI); cold-agent test: an agent that consulted only
+  Atlas shipped [Stillpoint](https://github.com/lucsdevgg/stillpoint).
+- **GalaxyCut** — 310/310 tests green; touch/responsive verified in real
+  Chromium from 320px phones to ultrawide, then on real tablet/phone.
+- **Agent Room** — 316/316 tests; room expiration and countdown verified
+  in code and tests, used daily to coordinate a real executor agent.
+- **AgentForge** — 15/15 tests, clean lint/typecheck, production build
+  green, English-first UI with pt-BR.
+- **Stillpoint** — v0.1.2 release with Windows `.exe` and Linux tarball
+  installers, not just source code.
+- **LearnFlow** — real AI responses proven end to end (streaming), not a
+  mock.
 
 ## 🛠️ Tech stack
 
@@ -51,16 +66,12 @@ current focus.
 
 </div>
 
-## 📊 GitHub stats
+## 📬 Work with me / talk to me
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lucsdevgg&show_icons=true&hide_border=true&bg_color=17130C&title_color=F2B33D&icon_color=F2B33D&text_color=FBF8EF&ring_color=F2B33D" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucsdevgg&layout=compact&hide_border=true&bg_color=17130C&title_color=F2B33D&text_color=FBF8EF" alt="Top Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=lucsdevgg&hide_border=true&background=17130C&stroke=F2B33D&ring=F2B33D&fire=F2B33D&currStreakLabel=F2B33D&sideLabels=FBF8EF&currStreakNum=FBF8EF&sideNums=FBF8EF&dates=A89F8D" alt="GitHub Streak"/>
-
-</div>
+Building something with AI agents or dev tools? Start with the
+[portfolio](https://lucsdevgg.vercel.app), watch
+[GaláxiaDev](https://www.youtube.com/@galaxiadev), or reach me on
+Instagram: [@lucsdev](https://www.instagram.com/lucsdev/).
 
 <div align="center">
 
